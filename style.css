@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+h1, h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.formulario{
+   display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+#formuario label {
+    margin-bottom: 5px;
+}
+#fomulario input {
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+#formulario button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.formuario button:hover {
+    background-color: #00ff0d;
+}
+.formulario button:active {
+    background-color: #94fc99;
+}
+.formulario button:focus {
+    outline: none;
+}
+
+.pesquisa {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+    color: #333;
+    background-color: #f5f5f5;
+    align-items: center;
+}
+
+.pesquisa input {
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+.pesquisa button {
+    padding: 10px 15px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    padding: 10px 15px;
+    width: 100px;
+}
+.pesquisa button:hover {
+    background-color: #00ff0d;
+}
+.lista_conteiner {
+    margin-top: 20px;
+    color: #333;
+    background-color: #f5f5f5;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+.alertas{
+    color: red;
+    font-weight: bold;
+    margin-top: 10px;
+}

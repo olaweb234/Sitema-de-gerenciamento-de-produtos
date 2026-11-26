@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Gerenciamento de Produtos</h1>
+
+<div class="formulario">
+    <form id="formulario">
+        <label for="nome">Nome do Produto:</label>
+        <input type="text" id="nome" required>
+
+        <label for="quantidade">quantidade</label>
+        <input type="number" id="quantidade" required min="1">
+
+        <label for="preco">Preço do Produto:</label>
+        <input type="number" id="preco" required min="0">
+
+        <button type="submit" id="adicionar">Adicionar Produto</button>
+    </form>
+</div>
+
+<div class="pesquisa">
+    <h2>Pesquisar Produto</h2>
+    <input type="text" id="input_entrada" placeholder="Digite o nome do produto">
+    <button id="pesquisar">pesquisar</button>
+    <button id="listar">listar</button>
+    <button id="editar">editar</button>
+    <button id="excluir">excluir</button>
+    <button id="ordenar">ordenar pelo preço</button>
+</div>
+
+<div class="lista_conteiner">
+    <h2>Lista de Produtos</h2>
+    <ul id="lista_html"></ul>
+</div>
+
+<div class="alertas">
+    <h2>alertas</h2>
+<p id="alerta_html" style="color: red; font-weight: bold;">Nenhum alerta</p>
+<p id="total_produtos_cadastrado">0</p>
+
+</div>
+
+</body>
+<script src="script.js"></script>
+</html>
